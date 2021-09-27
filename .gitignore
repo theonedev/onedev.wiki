@@ -1,0 +1,7 @@
+*.lock
+*.swp
+*.out
+*.tmp
+*.bak
+*~.nib
+*.DS_Store
