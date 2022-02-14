@@ -1,5 +1,3 @@
-In short, OneDev is an open source git server with built-in CI/CD.
-
 # Background
 
 I am a DevOps engineer. Some  years ago, we evaluated existing git servers but none suffice our needs. Hence I developed OneDev in my spare time, and used it in our shop, with very good results. 
@@ -88,6 +86,14 @@ Each discussion is threaded so that you can easily know discussions with new com
 --- 
 
 ![thread-comments](features/threaded-comments.png)
+
+## Write Markdown Pleasantly With a Smart Editor
+
+When embedding an image in a markdown file in GitHub/GitLab, you need to upload the image in a separate page, and then figure out the relative path to reference that image. With OneDev, you simply upload the image to desired folder in same editor, and the link will be generated automatically. 
+
+OneDev tracks your cursor in live preview mode, so that you can always preview what you are typing, without scrolling the window manually.
+
+![markdown](features/markdown.gif)
 
 ## SLOC History By Language Over Time
 
