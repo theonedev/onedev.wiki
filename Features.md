@@ -91,7 +91,7 @@ Each discussion is threaded so that you can easily know discussions with new com
 
 When embedding an image in a markdown file in GitHub/GitLab, you need to upload the image in a separate page, and then figure out the relative path to reference that image. With OneDev, you simply upload the image to desired folder in same editor, and the link will be generated automatically. 
 
-OneDev tracks your cursor in live preview mode, so that you can always preview what you are typing, without scrolling the window manually.
+OneDev tracks your cursor in edit window and scrolls the preview window as necessary so that you can always preview what you are typing.
 
 ![markdown](features/markdown.gif)
 
