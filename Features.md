@@ -1,6 +1,6 @@
 # Background
 
-I am a DevOps engineer. Some  years ago, we evaluated existing git servers but none suffice our needs. Hence I developed OneDev in my spare time, and used it in our shop, with very good results. 
+I am a DevOps engineer. Some years ago, we evaluated existing git servers but none suffice our needs. Hence I developed OneDev in my spare time, and used it in our shop, with very good results. 
 
 # Why "Next Generation"?
 
@@ -20,7 +20,7 @@ You can also jump to symbol definition in diff while reviewing commits or pull r
 
 ## Code Search with Regular Expression
 
-You may switch to any commit, and search code with regular expression. OneDev under the hood indexes the code with Lucene incrementally. At search time, literal tri-grams in the regular expression are extracted for a coarse search, followed by exact match in the result. This makes the regex search quite fast, even for large repositories like Linux.
+You may switch to any commit, and search code with regular expression. OneDev under the hood indexes the code with Lucene incrementally. At search time, literal tri-grams in the regular expression are extracted for a coarse search, followed by exact match in the result. This makes the regex search blazing fast, even for large repositories like Linux.
 
 ![regex](features/regex-search.gif)
 
@@ -34,8 +34,8 @@ Of course this can be done by many third party applications at GitHub, however t
 
 The simple open/close state of GitHub/GitLab issues does not work well at our shop, especially for issues submitted by our customers: 
 
-1. If we close issue upon committing the code, customer will be notified and may ask us for the release fixing the issue.
-2. If we close the issue at release time, QA might be confused at what issues to test as they all remain open at test time. 
+1. If developer closes issue upon committing the code, customer will be notified and may ask us for the release fixing the issue.
+2. If developer closes issue at release time, QA might be confused at what issues to test as they all remain open at test time. 
 
 To solve this issue, we created four states: open, committed, test ready and released:
 
